@@ -1,0 +1,50 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Injection Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/" class="navbar-brand">SQL Detection</a>
+        <ul class="navbar-menu">
+            <li><a href="/">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>SQL Injection Detection System</h1>
+            <p>Protect your databases by detecting SQL injection attacks in real-time with our system.</p>
+        </div>
+    </div>
+
+    <!-- SQL Query Form -->
+    <div class="container">
+        <div class="sql-form-wrapper">
+            <h2>Check for SQL Injection</h2>
+            <form action="/predict" method="POST" class="sql-form">
+                <label for="query">Enter your SQL Query:</label>
+                <textarea id="query" name="query" rows="4" required>{{ query }}</textarea>
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+
+            <!-- Display result if prediction exists -->
+            {% if prediction %}
+                <div class="result">
+                    <h2>Result:</h2>
+                    <p>{{ prediction }}</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

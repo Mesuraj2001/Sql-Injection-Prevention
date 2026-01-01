@@ -1,0 +1,41 @@
+<!-- templates/dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SQL Injection Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/" class="navbar-brand">SQL Detection</a>
+        <ul class="navbar-menu">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="container">
+        <h1>Welcome to your Dashboard</h1>
+        <p>Here you can manage your SQL injection detection activities and view reports.</p>
+
+        <h2>Features:</h2>
+        <ul>
+            <li>Monitor SQL queries in real-time</li>
+            <li>Review detected injection attempts</li>
+            <li>Access your detection history</li>
+        </ul>
+
+        <h2>Quick Links:</h2>
+        <ul>
+            <li><a href="/predict">Run a New Detection</a></li>
+            <li><a href="/history">View Detection History</a></li>
+        </ul>
+    </div>
+</body>
+</html>

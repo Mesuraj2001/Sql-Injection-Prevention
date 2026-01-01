@@ -1,0 +1,5 @@
+query,label
+SELECT * FROM users WHERE username = 'admin' --,1
+"SELECT id, name FROM products",0
+' OR '1'='1,1
+UPDATE users SET last_login = NOW(),0

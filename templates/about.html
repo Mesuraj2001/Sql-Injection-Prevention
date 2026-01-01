@@ -1,0 +1,42 @@
+<!-- templates/about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SQL Injection Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/" class="navbar-brand">SQL Detection</a>
+        <ul class="navbar-menu">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="{{ url_for('dashboard') }}">Dashboard</a></li>
+            <li><a href="{{ url_for('logout') }}">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <div class="container">
+        <h1>About Our SQL Injection Detection System</h1>
+        <p>
+            Our system helps prevent SQL injection attacks by detecting malicious SQL queries in real-time.
+            With this tool, you can protect your databases from vulnerabilities and ensure the security of your applications.
+        </p>
+
+        <h2>Features:</h2>
+        <ul>
+            <li>Real-time SQL Injection Detection</li>
+            <li>Machine Learning Based Detection Models</li>
+            <li>Easy Integration with Existing Systems</li>
+            <li>User-friendly Interface</li>
+        </ul>
+
+        <h2>Our Team:</h2>
+        <p>We are a team of security enthusiasts dedicated to building reliable software to secure your data and applications.</p>
+    </div>
+</body>
+</html>
